@@ -1,0 +1,11 @@
+# Calibracao persistente — Unidade Esteira Seletora (ES-02)
+# Configuracao final de producao em codigos/esteira_seletora/esteira_seletora.ino (EEPROM v5):
+#   TCS34725: I2C SDA/SCL (A4/A5), 50 kHz, ganho 16x, ATIME ~100 ms, classificador log-ratio
+#   1 = AZUL      -> Estagio 2 (IR D7 / Servo D3)
+#   2 = VERDE     -> Estagio 1 (IR D6 / Servo D4)
+#   3 = VERM.DESB -> Estagio 3 (IR D8 / Servo D2)
+#   Motor 24V (L298N ENA=D11, IN1=D12, IN2=D13) | Servos: 0 -> 60 deg (rampa 1500 ms + 2200 ms)
+PWM=255
+COR:1=0.3247,0.3424,0.3330,1118
+COR:2=0.3648,0.3630,0.2722,952
+COR:3=0.4512,0.3004,0.2485,976

@@ -1,0 +1,30 @@
+# Pasta local de resíduos / rascunhos
+residuo/
+residuos/
+
+# Arquivos temporários do sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Arquivos temporários do Word / LibreOffice
+~$*.docx
+~$*.xlsx
+~$*.pptx
+.~lock.*#
+
+# Artefatos de compilação do Arduino
+*.hex
+*.elf
+*.bin
+build/
+.arduino/
+
+# Backups e arquivos temporários de editores / CAD / Draw.io
+*.bak
+*.bkp
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
